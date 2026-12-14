@@ -11,7 +11,7 @@ Across enterprise and high-growth teams including **PepsiCo**, **Walmart**, and 
 | Role | Company | Dates |
 | --- | --- | --- |
 | Lead Software Engineer | [Turing](https://www.turing.com) · remote (US) | May 2022 – present |
-| Full Stack Engineer | [10Pearls](https://10pearls.com) | Jun 2024 – present |
+| Full Stack Engineer | [10Pearls](https://10pearls.com) | June 2024 – present |
 | Senior Software Engineer | [Confiz](https://confiz.com) | May 2021 – May 2022 |
 | MERN Stack Developer | [PureLogics](https://purelogics.net) | May 2018 – May 2021 |
 
@@ -84,7 +84,7 @@ Fintech financial planning for startups and SMBs: data automation, holistic anal
 
 - Built cash-flow forecasting that reduced forecasting errors by **40%**
 - Led legacy system migration, reducing server costs by **20%**
-- Task breakdown and assignment; Rest API integration; Agile delivery
+- Task breakdown and assignment; REST API integration; Agile delivery
 
 ---
 
@@ -98,7 +98,7 @@ Fintech financial planning for startups and SMBs: data automation, holistic anal
 Companion mobile app for the Reconstruct platform: floor plans, 360° camera capture, and transforming site imagery into 3D models for measure, inspect, and explore.
 
 - Online and offline modes; local and push notifications
-- LaunchDarkly SDK for feature flags; Rest API integration
+- LaunchDarkly SDK for feature flags; REST API integration
 - Increased application speed by **70%** vs the previous release
 - Scope, user stories, and full Agile ceremonies with the client
 
@@ -115,7 +115,7 @@ Demand planning and connected decision-making across functions (One Demand, Grav
 
 - Led discovery, ceremonies, and day-to-day team oversight with QA
 - Built admin reporting and content lifecycle sharing
-- Integrated client Rest APIs for charted reporting
+- Integrated client REST APIs for charted reporting
 - Video upload/share with emotion-based audience feedback
 - AWS deployment using VPC, EC2, ELB, and RDS
 
@@ -130,7 +130,7 @@ Demand planning and connected decision-making across functions (One Demand, Grav
 
 Allocating, tracking, and billing consulting talent with a simple UI and robust functionality.
 
-- Owned React app architecture and Spring Rest APIs
+- Owned React app architecture and Spring REST APIs
 - Client BA coordination and sprint demos
 - Google Speech-to-Text integration; Azure cloud run/manage/support
 - Delivery against deadlines
@@ -157,7 +157,7 @@ Helps game publishers grow revenue by letting gamers redeem and exchange earned 
 | --- | --- |
 | **Role** | Software Engineer · Full Stack |
 | **Links** | [bridge18.com](https://www.bridge18.com/) |
-| **Tech** | ReactJS, Node.js, Sequelize, ExpressJS, MySQL, Google APIs & Maps, AWS S3, AWS deployment |
+| **Tech** | ReactJS, Node.js, Sequelize, Express.js, MySQL, Google APIs & Maps, AWS S3, AWS deployment |
 
 Cost-effective fleet, trucking, shipping, and load management for small trucking companies across North America (~18 months delivery).
 
@@ -172,7 +172,7 @@ Cost-effective fleet, trucking, shipping, and load management for small trucking
 | --- | --- |
 | **Role** | Software Engineer · Next.js & Node.js |
 | **Links** | [next-hire.com](http://www.next-hire.com/) |
-| **Tech** | Next.js, Node.js, ExpressJS, MySQL, Formik, Yup, Sequelize, MUI |
+| **Tech** | Next.js, Node.js, Express.js, MySQL, Formik, Yup, Sequelize, MUI |
 
 Tinder-inspired hiring flow where candidates keep a brief profile and employers shortlist quickly; also built the React admin panel to activate/deactivate company employers.
 
