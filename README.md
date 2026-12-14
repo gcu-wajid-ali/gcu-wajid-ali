@@ -22,6 +22,11 @@ Across enterprise and high-growth teams including **PepsiCo**, **Walmart**, and 
 - **AI & Cloud:** LangGraph, LangChain, RAG / Self-RAG, Ollama, ChromaDB, Prompt & Context Engineering, AWS Certified (Solutions Architect – Associate, AI Practitioner – Foundational), Azure DevOps
 - **Leadership & Delivery:** Technical team leadership, architecture & code reviews, stakeholder communication, pre-sales, mentoring, Agile/Scrum
 
+## Open source
+
+- **[Folio DS](https://github.com/gcu-wajid-ali/folio-ds)** — cross-platform design system (tokens, React, React Native, Storybook, CI)
+- **[AskHWU / RAG Chatbot](https://github.com/gcu-wajid-ali/RAG-Chatbot)** — local-first Self-RAG student support chatbot
+
 ## Selected case studies
 
 ### 1. AskHWU — Intelligent Self-RAG Student Support Chatbot
