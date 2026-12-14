@@ -1,11 +1,10 @@
 # Wajid Ali
 
-**Senior Software Engineer** · Glasgow, UK  
-AWS Certified · Full-stack (web, mobile, backend) · Agentic AI
+Glasgow, UK · [Email](mailto:gcu.wajid.ali@gmail.com) · [LinkedIn](https://www.linkedin.com/in/wajid-ali-28ab63122) · [AskHWU](https://github.com/gcu-wajid-ali/RAG-Chatbot)
 
-I ship production software across web, mobile, and backend, and I lead engineering teams through delivery. **7+ years** with React, React Native, Next.js, NestJS, and Node.js. **MSc Artificial Intelligence (Distinction)**, Heriot-Watt University.
+**Senior / Lead Full-Stack & AI Software Engineer with 7+ years of experience building scalable web, mobile, and cloud applications, backed by an MSc in Artificial Intelligence (Distinction) from Heriot-Watt University, UK.** I specialise in React, TypeScript, Next.js, React Native, and Node.js, and have recently focused on designing grounded, local-first RAG and agentic AI systems.
 
-[Email](mailto:gcu.wajid.ali@gmail.com) · [LinkedIn](https://www.linkedin.com/in/wajid-ali-28ab63122) · [AskHWU / RAG Chatbot](https://github.com/gcu-wajid-ali/RAG-Chatbot)
+Across enterprise and high-growth teams including **PepsiCo**, **Walmart**, and **Finmark** (acquired by BILL), I have led engineering squads, delivered design systems and multi-platform products, cut forecasting errors and server costs, and improved application performance. I enjoy bridging product requirements, clean architecture, and practical AI to ship reliable software from idea to production.
 
 ## Experience
 
@@ -16,13 +15,12 @@ I ship production software across web, mobile, and backend, and I lead engineeri
 | Senior Software Engineer | [Confiz](https://confiz.com) | May 2021 – May 2022 |
 | MERN Stack Developer | [PureLogics](https://purelogics.net) | May 2018 – May 2021 |
 
-## Focus
+## Core strengths & tech stack
 
-- **Product engineering** — React, TypeScript, Next.js, React Native, NestJS, Node.js
-- **Leadership** — cross-functional teams from requirements through release, mentoring, and delivery
-- **Agentic AI** — Self-RAG, LangGraph, LangChain, MCP, prompt and context engineering
-- **Cloud & delivery** — AWS, Azure, Docker, CI/CD (Jenkins, AWS CodePipeline, Azure DevOps)
-- **Data** — PostgreSQL, MySQL, MongoDB, GraphQL
+- **Frontend & Mobile:** React, TypeScript, JavaScript, Next.js, React Native, Expo, Redux Toolkit, React Query, Tailwind CSS, Material UI, Storybook, Jest, React Testing Library, Cypress
+- **Backend & Data:** Node.js, NestJS, Express, GraphQL, REST APIs, PostgreSQL, MySQL, MongoDB, SQLite, Docker
+- **AI & Cloud:** LangGraph, LangChain, RAG / Self-RAG, Ollama, ChromaDB, Prompt & Context Engineering, AWS Certified (Solutions Architect – Associate, AI Practitioner – Foundational), Azure DevOps
+- **Leadership & Delivery:** Technical team leadership, architecture & code reviews, stakeholder communication, pre-sales, mentoring, Agile/Scrum
 
 ## Selected work
 
@@ -58,14 +56,6 @@ Demand planning and reporting: admin reporting, content lifecycle, Rest API inte
 - **[AcQyr Exchange](https://acqyrexchange.com/)** — game-reward redemption PWA (React lead; AWS Amplify / Cognito)
 - **[Bridge18 / Convoy](https://www.bridge18.com/)** — fleet and load management (full stack; React, Node, MySQL, AWS)
 - **[NextHire](http://www.next-hire.com/)** — hiring product (Next.js & Node)
-
-## Stack
-
-**Languages & UI** — TypeScript, JavaScript, HTML, CSS, React, Next.js, React Native, Expo, Angular, Redux, React Query, Apollo, Tailwind, MUI  
-**Backend & data** — Node.js, NestJS, Express, GraphQL, PostgreSQL, MySQL, MongoDB, Sequelize  
-**Quality & tooling** — Jest, React Testing Library, Cypress, Storybook, Docker, Git, ESLint  
-**Cloud** — AWS (Solutions Architect – Associate, AI Practitioner), Azure DevOps / CI/CD  
-**AI** — LangChain, LangGraph, RAG, MCP, Ollama, prompt & context engineering
 
 ## Education & certifications
 
