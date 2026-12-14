@@ -3,7 +3,7 @@
 **Senior Software Engineer** · Glasgow, UK  
 AWS Certified · Full-stack (web, mobile, backend) · Agentic AI
 
-I ship production software across web, mobile, and backend, and I lead engineering teams through delivery. **8+ years** with React, React Native, Next.js, NestJS, and Node.js. **MSc Artificial Intelligence (Distinction)**, Heriot-Watt University.
+I ship production software across web, mobile, and backend, and I lead engineering teams through delivery. **7+ years** with React, React Native, Next.js, NestJS, and Node.js. **MSc Artificial Intelligence (Distinction)**, Heriot-Watt University.
 
 [Email](mailto:gcu.wajid.ali@gmail.com) · [LinkedIn](https://www.linkedin.com/in/wajid-ali-28ab63122) · [AskHWU / RAG Chatbot](https://github.com/gcu-wajid-ali/RAG-Chatbot)
 
