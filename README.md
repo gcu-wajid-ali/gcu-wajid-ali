@@ -1,7 +1,6 @@
 # Wajid Ali
 
-Glasgow, UK  
-[gcu.wajid.ali@gmail.com](mailto:gcu.wajid.ali@gmail.com) · [https://www.linkedin.com/in/wajid-ali-28ab63122](https://www.linkedin.com/in/wajid-ali-28ab63122)
+Glasgow, UK · [Email](mailto:gcu.wajid.ali@gmail.com) · [LinkedIn](https://www.linkedin.com/in/wajid-ali-28ab63122)
 
 **Senior / Lead Full-Stack & AI Software Engineer with 7+ years of experience building scalable web, mobile, and cloud applications, backed by an MSc in Artificial Intelligence (Distinction) from Heriot-Watt University, UK.** I specialise in React, TypeScript, Next.js, React Native, and Node.js, and have recently focused on designing grounded, local-first RAG and agentic AI systems.
 
@@ -29,7 +28,7 @@ Across enterprise and high-growth teams including **PepsiCo**, **Walmart**, and 
 | | |
 | --- | --- |
 | **Role** | AI & Full-Stack Engineer · Heriot-Watt University (MSc AI) |
-| **Links** | https://github.com/gcu-wajid-ali/RAG-Chatbot |
+| **Links** | [GitHub](https://github.com/gcu-wajid-ali/RAG-Chatbot) |
 | **Tech** | React 18, Vite, Redux Toolkit, Tailwind CSS, Node.js, Express, LangGraph, LangChain, Ollama (llama3, nomic-embed-text), ChromaDB, Docker, SQLite, Server-Sent Events (SSE) |
 
 Privacy-preserving, local-first Self-Reflective Retrieval-Augmented Generation (Self-RAG) conversational AI for Heriot-Watt University Student Services. Grounds all responses in a verified institutional FAQ knowledge base to prevent hallucinations on policy-sensitive enquiries—without external cloud LLM APIs.
@@ -45,7 +44,7 @@ Privacy-preserving, local-first Self-Reflective Retrieval-Augmented Generation (
 | | |
 | --- | --- |
 | **Role** | Senior Software Engineer (Next.js / React Native) |
-| **Links** | https://mfgproplus-eu.pepsico.com/app/forms/login |
+| **Links** | [MFGPro+](https://mfgproplus-eu.pepsico.com/app/forms/login) |
 | **Tech** | JavaScript, TypeScript, React, Next.js, React Native, Redux Toolkit, React Query, Tailwind CSS, Material UI, AG Grid, i18next, NextAuth / OAuth (react-native-app-auth), NATS, FullStory, AppDynamics, WalkMe, GrowthBook, Jest, React Testing Library, MSW, Azure DevOps |
 
 PepsiCo’s manufacturing operations platform for plant teams to run shifts, track production and quality, and act on floor issues. Ships as a Next.js web app and a React Native iOS app (iPad and iPhone) sharing `@mfgpro/core` for API clients, hooks, and business logic.
@@ -62,7 +61,7 @@ PepsiCo’s manufacturing operations platform for plant teams to run shifts, tra
 | | |
 | --- | --- |
 | **Role** | Senior Software Engineer (React / React Native) |
-| **Links** | https://peacock.pepsico.com |
+| **Links** | [Peacock](https://peacock.pepsico.com) |
 | **Tech** | Storybook, JavaScript, TypeScript, React, React Native, Expo, Jest, React / React Native Testing Library, Okta, MCP |
 
 UI component library and design guidelines to standardize PepsiCo websites and mobile apps globally (consistency, efficiency, scalability, reusability, faster development). Built foundational blocks for web and mobile; maintained the Peacock showcase site and Storybook docs.
@@ -78,7 +77,7 @@ UI component library and design guidelines to standardize PepsiCo websites and m
 | | |
 | --- | --- |
 | **Role** | Full Stack Software Engineer (React / Node) |
-| **Links** | https://finmark.com |
+| **Links** | [finmark.com](https://finmark.com) |
 | **Tech** | HTML/CSS, JavaScript, TypeScript, React, Redux, React Query, unit testing, Cypress E2E, GraphQL |
 
 Fintech financial planning for startups and SMBs: data automation, holistic analysis, and confident forecasting. Later acquired by BILL.
@@ -93,7 +92,7 @@ Fintech financial planning for startups and SMBs: data automation, holistic anal
 | | |
 | --- | --- |
 | **Role** | Senior Software Engineer (React / React Native) |
-| **Links** | https://reconstructinc.com/ · [App Store](https://apps.apple.com/pk/app/reconstruct-capture/id1471432334) · [Play Store](https://play.google.com/store/apps/details?id=com.reconstructinc.capture) |
+| **Links** | [Website](https://reconstructinc.com/) · [App Store](https://apps.apple.com/pk/app/reconstruct-capture/id1471432334) · [Play Store](https://play.google.com/store/apps/details?id=com.reconstructinc.capture) |
 | **Tech** | React Native, React Query, Expo Bare Workflow, Redux Toolkit, Sagas, Jest, React Native Testing Library, Storybook, Node.js, Python, PostgreSQL, CI/CD, push notifications |
 
 Companion mobile app for the Reconstruct platform: floor plans, 360° camera capture, and transforming site imagery into 3D models for measure, inspect, and explore.
@@ -109,7 +108,7 @@ Companion mobile app for the Reconstruct platform: floor plans, 360° camera cap
 | | |
 | --- | --- |
 | **Role** | Lead Software Engineer · ReactJS Team Lead (~50 engineers) |
-| **Links** | https://www.ianthomasfarrell.com/home/walmart-intelligent-business-growth-2p3ft |
+| **Links** | [Case study](https://www.ianthomasfarrell.com/home/walmart-intelligent-business-growth-2p3ft) |
 | **Tech** | ReactJS, Redux Toolkit, Sagas, Jest, Enzyme, Storybook, MUI, CRA, Java Spring Boot, PostgreSQL, AWS Cognito, CI/CD, microservices, Docker |
 
 Demand planning and connected decision-making across functions (One Demand, Gravity, collaboration workbench).
@@ -126,7 +125,7 @@ Demand planning and connected decision-making across functions (One Demand, Grav
 | | |
 | --- | --- |
 | **Role** | Lead Software Engineer · ReactJS Team Lead |
-| **Links** | https://confiz.talentgrok.com/ |
+| **Links** | [TalentBook](https://confiz.talentgrok.com/) |
 | **Tech** | ReactJS, Redux, Sagas, Jest, Enzyme, CRA, Spring Boot, PostgreSQL, Azure, Office 365, CI/CD |
 
 Allocating, tracking, and billing consulting talent with a simple UI and robust functionality.
@@ -142,7 +141,7 @@ Allocating, tracking, and billing consulting talent with a simple UI and robust 
 | | |
 | --- | --- |
 | **Role** | Senior Software Engineer · ReactJS Team Lead |
-| **Links** | https://acqyrexchange.com/ |
+| **Links** | [acqyrexchange.com](https://acqyrexchange.com/) |
 | **Tech** | ReactJS, PWA, Redux, Sagas, Jest, Enzyme, Webpack, Babel, Node.js, PostgreSQL, CI/CD, AWS Amplify, Cognito |
 
 Helps game publishers grow revenue by letting gamers redeem and exchange earned digital rewards into local currency.
@@ -157,7 +156,7 @@ Helps game publishers grow revenue by letting gamers redeem and exchange earned 
 | | |
 | --- | --- |
 | **Role** | Software Engineer · Full Stack |
-| **Links** | https://www.bridge18.com/ |
+| **Links** | [bridge18.com](https://www.bridge18.com/) |
 | **Tech** | ReactJS, Node.js, Sequelize, ExpressJS, MySQL, Google APIs & Maps, AWS S3, AWS deployment |
 
 Cost-effective fleet, trucking, shipping, and load management for small trucking companies across North America (~18 months delivery).
@@ -172,7 +171,7 @@ Cost-effective fleet, trucking, shipping, and load management for small trucking
 | | |
 | --- | --- |
 | **Role** | Software Engineer · Next.js & Node.js |
-| **Links** | http://www.next-hire.com/ |
+| **Links** | [next-hire.com](http://www.next-hire.com/) |
 | **Tech** | Next.js, Node.js, ExpressJS, MySQL, Formik, Yup, Sequelize, MUI |
 
 Tinder-inspired hiring flow where candidates keep a brief profile and employers shortlist quickly; also built the React admin panel to activate/deactivate company employers.
