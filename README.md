@@ -2,7 +2,11 @@
 
 Glasgow, UK · [Email](mailto:gcu.wajid.ali@gmail.com) · [LinkedIn](https://www.linkedin.com/in/wajid-ali-28ab63122)
 
+<<<<<<< HEAD
 **Senior / Lead Full-Stack with 7+ years of experience building scalable web, mobile, and cloud applications, backed by an MSc in Artificial Intelligence (Distinction) from Heriot-Watt University, UK.** I specialise in React, TypeScript, Next.js, React Native, and Node.js, and have recently focused on designing grounded, local-first RAG and agentic AI systems.
+=======
+**Senior Full-Stack & AI Software Engineer with 7+ years of experience building scalable web, mobile, and cloud applications, backed by an MSc in Artificial Intelligence (Distinction) from Heriot-Watt University, UK.** I specialise in React, TypeScript, Next.js, React Native, and Node.js, and have recently focused on designing grounded, local-first RAG and agentic AI systems.
+>>>>>>> 0fc2c1a (Align job title to Senior Software Engineer)
 
 Across enterprise and high-growth teams including **PepsiCo**, **Walmart**, and **Finmark** (acquired by BILL), I have led engineering squads, delivered design systems and multi-platform products, cut forecasting errors and server costs, and improved application performance. I enjoy bridging product requirements, clean architecture, and practical AI to ship reliable software from idea to production.
 
@@ -10,7 +14,7 @@ Across enterprise and high-growth teams including **PepsiCo**, **Walmart**, and 
 
 | Role | Company | Dates |
 | --- | --- | --- |
-| Lead Software Engineer | [Turing](https://www.turing.com) · remote (US) | May 2022 – present |
+| Senior Software Engineer | [Turing](https://www.turing.com) · remote (US) | May 2022 – present |
 | Full Stack Engineer | [10Pearls](https://10pearls.com) | June 2024 – present |
 | Senior Software Engineer | [Confiz](https://confiz.com) | May 2021 – May 2022 |
 | MERN Stack Developer | [PureLogics](https://purelogics.net) | May 2018 – May 2021 |
