@@ -2,7 +2,7 @@
 
 Glasgow, UK · [Email](mailto:gcu.wajid.ali@gmail.com) · [LinkedIn](https://www.linkedin.com/in/wajid-ali-28ab63122)
 
-**Senior Full-Stack Software Engineer with 7+ years of experience building scalable web, mobile, and cloud applications, backed by an MSc in Artificial Intelligence (Distinction) from Heriot-Watt University, UK.** I specialise in React, TypeScript, Next.js, React Native, and Node.js, python, and have recently focused on designing grounded, local-first RAG and agentic AI systems.
+**Senior Full-Stack Software Engineer with 7+ years of experience building scalable web, mobile, and cloud applications, backed by an MSc in Artificial Intelligence (Distinction) from Heriot-Watt University, UK.** I specialise in React, TypeScript, Next.js, React Native, and Node.js, Python, and have recently focused on designing grounded, local-first RAG and agentic AI systems.
 
 Across enterprise and high-growth teams including **PepsiCo**, **Walmart**, and **Finmark** (acquired by BILL), I have led engineering squads, delivered design systems and multi-platform products, cut forecasting errors and server costs, and improved application performance. I enjoy bridging product requirements, clean architecture, and practical AI to ship reliable software from idea to production.
 
@@ -18,7 +18,7 @@ Across enterprise and high-growth teams including **PepsiCo**, **Walmart**, and 
 ## Core strengths & tech stack
 
 - **Frontend & Mobile:** React, TypeScript, JavaScript, Next.js, React Native, Expo, Redux Toolkit, React Query, Tailwind CSS, Material UI, Storybook, Jest, React Testing Library, Cypress
-- **Backend & Data:** Node.js, NestJS, Express, GraphQL, REST APIs, PostgreSQL, MySQL, MongoDB, SQLite, Docker
+- **Backend & Data:** Node.js, NestJS, Express, GraphQL, REST APIs, PostgreSQL, MySQL, MongoDB, SQLite, Docker, Python
 - **AI & Cloud:** LangGraph, LangChain, RAG / Self-RAG, Ollama, ChromaDB, Prompt & Context Engineering, AWS Certified (Solutions Architect – Associate, AI Practitioner – Foundational), Azure DevOps
 - **Leadership & Delivery:** Technical team leadership, architecture & code reviews, stakeholder communication, pre-sales, mentoring, Agile/Scrum
 
