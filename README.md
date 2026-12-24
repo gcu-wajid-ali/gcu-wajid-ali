@@ -2,7 +2,7 @@
 
 Glasgow, UK · [Email](mailto:gcu.wajid.ali@gmail.com) · [LinkedIn](https://www.linkedin.com/in/wajid-ali-28ab63122)
 
-**Senior Full-Stack Software Engineer with 7+ years of experience building scalable web, mobile, and cloud applications, backed by an MSc in Artificial Intelligence (Distinction) from Heriot-Watt University, UK.** I specialise in React, TypeScript, Next.js, React Native, and Node.js, and have recently focused on designing grounded, local-first RAG and agentic AI systems.
+**Senior Full-Stack Software Engineer with 7+ years of experience building scalable web, mobile, and cloud applications, backed by an MSc in Artificial Intelligence (Distinction) from Heriot-Watt University, UK.** I specialise in React, TypeScript, Next.js, React Native, and Node.js, python, and have recently focused on designing grounded, local-first RAG and agentic AI systems.
 
 Across enterprise and high-growth teams including **PepsiCo**, **Walmart**, and **Finmark** (acquired by BILL), I have led engineering squads, delivered design systems and multi-platform products, cut forecasting errors and server costs, and improved application performance. I enjoy bridging product requirements, clean architecture, and practical AI to ship reliable software from idea to production.
 
