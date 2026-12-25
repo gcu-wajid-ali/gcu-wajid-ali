@@ -10,7 +10,7 @@ Across enterprise and high-growth teams including **PepsiCo**, **Walmart**, and 
 
 | Role | Company | Dates |
 | --- | --- | --- |
-| Senior Software Engineer | [Turing](https://www.turing.com) · remote (US), contract | May 2022 – present |
+| Senior Software Engineer | [Turing](https://www.turing.com) · remote (US), contract | May 2022 – Present |
 | Full Stack Engineer | [10Pearls](https://10pearls.com) | June 2024 – August 2025 |
 | Senior Software Engineer | [Confiz](https://confiz.com) | May 2021 – May 2022 |
 | MERN Stack Developer | [PureLogics](https://purelogics.net) | May 2018 – May 2021 |
