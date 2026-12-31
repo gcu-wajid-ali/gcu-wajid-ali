@@ -2,7 +2,7 @@
 
 Glasgow, UK · [Email](mailto:gcu.wajid.ali@gmail.com) · [LinkedIn](https://www.linkedin.com/in/wajid-ali-28ab63122)
 
-**Full-Stack Software Engineer building scalable web, mobile, and cloud applications with the MERN stack, React Native, and Python, backed by an MSc in Artificial Intelligence (Distinction) from Heriot-Watt University, UK.** I work across MongoDB, Express, React, and Node.js with TypeScript end to end, ship cross-platform mobile apps with React Native, and build Python services with FastAPI. Recently I have focused on designing grounded, local-first RAG and agentic AI systems.
+**Full-Stack Software Engineer working in TypeScript, JavaScript, and Python across web, mobile, and cloud, backed by an MSc in Artificial Intelligence (Distinction) from Heriot-Watt University, UK.** I build React and Next.js front ends, Node.js and Express APIs on MongoDB or PostgreSQL, cross-platform mobile apps with React Native, and Python services with FastAPI. Recently I have focused on designing grounded, local-first RAG and agentic AI systems.
 
 Across enterprise and high-growth teams including **PepsiCo**, **Walmart**, and **Finmark** (acquired by BILL), I have led engineering squads, delivered design systems and multi-platform products, cut forecasting errors and server costs, and improved application performance. I enjoy bridging product requirements, clean architecture, and practical AI to ship reliable software from idea to production.
 
@@ -17,12 +17,14 @@ Across enterprise and high-growth teams including **PepsiCo**, **Walmart**, and 
 
 ## Core strengths & tech stack
 
-- **MERN & JavaScript:** MongoDB, Express, React, Node.js, TypeScript, JavaScript, Next.js, NestJS, GraphQL, REST APIs, Redux Toolkit, React Query
+- **Languages:** TypeScript, JavaScript, Python, SQL, HTML, CSS
+- **Frontend:** React, Next.js, Redux Toolkit, React Query, Tailwind CSS, Material UI, Storybook
 - **Mobile:** React Native, Expo
-- **Python:** Python, FastAPI, scikit-learn, LangChain, LangGraph
-- **UI & Testing:** Tailwind CSS, Material UI, Storybook, Jest, React Testing Library, Cypress
-- **Data & Cloud:** PostgreSQL, MySQL, MongoDB, SQLite, Docker, AWS Certified (Solutions Architect – Associate, AI Practitioner – Foundational), Azure DevOps
-- **AI:** RAG / Self-RAG, Ollama, ChromaDB, Prompt & Context Engineering
+- **Backend:** Node.js, Express, NestJS, FastAPI, GraphQL, REST APIs
+- **Databases:** MongoDB, PostgreSQL, MySQL, SQLite
+- **AI & ML:** LangChain, LangGraph, RAG / Self-RAG, Ollama, ChromaDB, scikit-learn, Prompt & Context Engineering
+- **Cloud & DevOps:** AWS Certified (Solutions Architect – Associate, AI Practitioner – Foundational), Docker, Azure DevOps
+- **Testing:** Jest, React Testing Library, Cypress
 - **Leadership & Delivery:** Technical team leadership, architecture & code reviews, stakeholder communication, pre-sales, mentoring, Agile/Scrum
 
 ## Education & certifications
