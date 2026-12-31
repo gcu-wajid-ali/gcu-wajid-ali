@@ -4,7 +4,7 @@ Glasgow, UK · [Email](mailto:gcu.wajid.ali@gmail.com) · [LinkedIn](https://www
 
 **Full-Stack Software Engineer working in TypeScript, JavaScript, and Python across web, mobile, and cloud, backed by an MSc in Artificial Intelligence (Distinction) from Heriot-Watt University, UK.** I build React and Next.js front ends, Node.js and Express APIs on MongoDB or PostgreSQL, cross-platform mobile apps with React Native, and Python services with FastAPI. Recently I have focused on designing grounded, local-first RAG and agentic AI systems.
 
-Across enterprise and high-growth teams including **PepsiCo**, **Walmart**, and **Finmark** (acquired by BILL), I have led engineering squads, delivered design systems and multi-platform products, cut forecasting errors and server costs, and improved application performance. I enjoy bridging product requirements, clean architecture, and practical AI to ship reliable software from idea to production.
+Across enterprise and high-growth teams including **PepsiCo**, **Walmart**, and **Finmark** (acquired by BILL), I have built design systems and multi-platform products, cut forecasting errors and server costs, and improved application performance. I enjoy bridging product requirements, clean architecture, and practical AI to ship reliable software from idea to production.
 
 ## Experience
 
@@ -25,7 +25,7 @@ Across enterprise and high-growth teams including **PepsiCo**, **Walmart**, and 
 - **AI & ML:** LangChain, LangGraph, RAG / Self-RAG, Ollama, ChromaDB, scikit-learn, Prompt & Context Engineering
 - **Cloud & DevOps:** AWS Certified (Solutions Architect – Associate, AI Practitioner – Foundational), Docker, Azure DevOps
 - **Testing:** Jest, React Testing Library, Cypress
-- **Leadership & Delivery:** Technical team leadership, architecture & code reviews, stakeholder communication, pre-sales, mentoring, Agile/Scrum
+- **Practices:** Architecture & code reviews, Agile/Scrum
 
 ## Education & certifications
 
